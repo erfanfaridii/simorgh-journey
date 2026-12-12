@@ -2,7 +2,7 @@ SIMORGH JOURNEY LOG
 Departure: Confirmed
 Guide: Hudhud
 Destination: Mount Qaf
-Map: Draft
+Map: Reviewed
 Current valley: Love
 Weather: Clear
 Water: Checked
@@ -11,5 +11,5 @@ Camp: Ready
 Watch: Active
 Formation: Stable
 Supplies: Checked
-Song: Draft
+Song: Final
 Next checkpoint: Unknown
