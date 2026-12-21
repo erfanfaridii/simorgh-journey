@@ -1,0 +1,4 @@
+RELEASE NOTES
+Target: 1.0.0
+Included: Reviewed caravan registry
+Status: Draft
